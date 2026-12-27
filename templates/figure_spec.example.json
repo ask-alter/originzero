@@ -1,0 +1,37 @@
+{
+  "journal": "Nature",
+  "engine": "auto",
+  "out": "./figures_out",
+  "items": [
+    {
+      "file": "data/xrd.csv",
+      "kind": "XRD_STACK",
+      "column": "single",
+      "overrides": {"xlabel": "2θ (°)", "ylabel": "Intensity (a.u.)"}
+    },
+    {
+      "file": "data/xps_narrow.csv",
+      "kind": "XPS_NARROW",
+      "column": "single",
+      "overrides": {"xlabel": "Binding Energy (eV)", "ylabel": "Intensity (a.u.)", "peak_labels": ["C–C", "C–O", "O–C=O"], "max_peaks": 3}
+    },
+    {
+      "file": "data/tga_dtg.csv",
+      "kind": "TGA_DTG",
+      "column": "single",
+      "overrides": {"xlabel": "Temperature (°C)", "ylabel": "Weight (%)", "y2label": "DTG (% min⁻¹)"}
+    },
+    {
+      "file": "data/eis.csv",
+      "kind": "EIS_NYQUIST",
+      "column": "single",
+      "overrides": {"xlabel": "Z′ (Ω)", "ylabel": "-Z″ (Ω)"}
+    },
+    {
+      "file": "data/tensile_grouped.csv",
+      "kind": "STRESS_STRAIN",
+      "column": "double",
+      "overrides": {"xlabel": "Strain (%)", "ylabel": "Stress (MPa)", "smooth": false, "legend": true}
+    }
+  ]
+}

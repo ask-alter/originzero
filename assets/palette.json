@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "version": "2.0.0",
+    "principle": "色盲友好（Okabe-Ito / Paul Tol 衍生）、避免红绿成对、灰度打印可用线型/标记辅助区分；连续热图禁用 jet。",
+    "colorblind_safe": true
+  },
+  "series": {
+    "primary": ["#0072B2", "#D55E00", "#009E73", "#E69F00", "#56B4E9", "#CC79A7", "#332288", "#882255"],
+    "okabe_ito": ["#0072B2", "#D55E00", "#009E73", "#E69F00", "#56B4E9", "#CC79A7", "#F0E442"],
+    "muted_nature": ["#0072B2", "#D55E00", "#009E73", "#E69F00", "#56B4E9", "#CC79A7", "#7B6BA8", "#5B8FA3"],
+    "tol_muted_10": ["#332288", "#88CCEE", "#44AA99", "#117733", "#999933", "#DDCC77", "#CC6677", "#882255", "#AA4499", "#D55E00"],
+    "grayscale": ["#000000", "#505050", "#808080", "#B0B0B0", "#404040", "#909090"]
+  },
+  "xps_fills": ["#7FC8A9", "#F4A261", "#E76F51", "#8ECAE6", "#C77DFF", "#FFD166", "#90BE6D"],
+  "semantic": {
+    "background": "#FFFFFF",
+    "axis": "#000000",
+    "fit_line": "#D55E00",
+    "raw_data": "#222222",
+    "raw_scatter": "#333333",
+    "envelope": "#111111",
+    "baseline": "#808080",
+    "guide_line": "#A6A6A6",
+    "reference_card": "#7A7A7A",
+    "highlight": "#C00000",
+    "inset_border": "#333333"
+  },
+  "colormaps": {
+    "sequential": "viridis",
+    "diverging": "RdBu_r",
+    "heatmap": "viridis",
+    "origin_equivalent": "Maple / Blue-Yellow / Gray"
+  },
+  "line_styles": ["-", "--", "-.", ":"],
+  "markers": ["o", "s", "^", "D", "v", "P", "X"],
+  "hatches": ["", "//", "\\\\", "xx", ".."],
+  "forbidden": ["荧光粉 #FF00FF", "纯亮绿 #00FF00", "纯黄 #FFFF00 作线条", "彩虹色 jet 作连续热图"]
+}

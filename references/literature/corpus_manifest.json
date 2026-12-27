@@ -1,0 +1,93 @@
+{
+  "_note": "从 Nature Communications 开放获取文献（经 Europe PMC 检索 + PMC 官方 CDN 下载高清原图与 JATS XML 全文）中精选的原图范例，仅用于本地科研绘图风格学习与对照，版权归原作者与出版方所有，受各条标注的 CC 许可证约束。请勿把范例原图当作自己的实验数据提交发表。",
+  "items": [
+    {
+      "file": "exemplars/exemplar_01_bar_strength_modulus_tensile_NC2026.png",
+      "figure_label": "Fig. 6",
+      "pmcid": "PMC13522584",
+      "doi": "10.1038/s41467-026-77206-8",
+      "paper_title": "Composites of covalently linked lignin and cellulose from one feedstock",
+      "journal": "Nature Communications",
+      "open_access_license": "CC by 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "figure_caption": "Characterizations of ESLP. a Tensile stress-strain curves of ESLP and pulp. b Tensile strength and c modulus of ESLP and pulp. d Wet tensile stress-strain curves of ESLP and pulp. e Wet tensile strength and f modulus of ESLP and pulp. SEM images of g ESLP and h pulp. i Contact angle images of ESLP and pulp after different times. The error bars represent the standard deviation of data from three replicate measurements. ESL Epoxy-functionalized syringolated lignin, ESLP ESL-pulp composite."
+    },
+    {
+      "file": "exemplars/exemplar_02_FTIR_stress_strain_mechanics_NC2026.png",
+      "figure_label": "Fig. 3",
+      "pmcid": "PMC13612819",
+      "doi": "10.1038/s41467-026-76723-w",
+      "paper_title": "A versatile and simple rectangular-topology strategy enables robust hydrogels",
+      "journal": "Nature Communications",
+      "open_access_license": "CC by-nc-nd 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "figure_caption": "Structural characterization, mechanical properties, and model parameters of RN hydrogels and controls. a FT-IR spectra of OH-GE-Cardol crosslinker, Pre-PU intermediate, PEG n = 9/90 /OH-GE-Cardol, PEG n = 9 /OH-GE-Cardol, and PEG n = 90 . b XRD patterns of PEG n = 9/90 /OH-GE-Cardol hydrogel, PEG n = 9 /OH-GE-Cardol hydrogel, and PEG n = 90 . c Sol-Gel transition of the hydrogel. d Tensile stress-strain curves of PEG n = 9/90 /OH-GE-Cardol and PEG n = 9 /OH-GE-Cardol hydrogels with corresponding fittings based on the H‑bonds Arruda-Boyce model (HAB)/the H-bonds strain‑induced ordering model (HSI) model. e Schematic of the crosslinking node structure in PEG n = 9/90 /OH-GE-Cardol hydrogel. f Schematic of the crosslinking node structure in PEG n = 9/90 /BDPD hydrogel. g Comparison of fitted parameters (H-bond density parameter, Shear modulus, H-bond contribution, Hardening modulus, Max-ordering degree, H-bond reorganization) for the PEG n =9/90 /OH-GE-Cardol and PEG n = 9 /OH-GE-Cardol hydrogels. h Tensile and i compressive stress-strain curves of hydrogels with fixed OH-GE-Cardol crosslinker and varying long-to-short chain ratios (1:1, 2:1, and 1:2). j AFM characterization of the System 1 RN hydrogel, including the phase image, the height image, and a magnified view of the rectangular structures within it."
+    },
+    {
+      "file": "exemplars/exemplar_03_hydrogel_mechanics_swelling_fatigue_NC2026.png",
+      "figure_label": "Fig. 4",
+      "pmcid": "PMC13612819",
+      "doi": "10.1038/s41467-026-76723-w",
+      "paper_title": "A versatile and simple rectangular-topology strategy enables robust hydrogels",
+      "journal": "Nature Communications",
+      "open_access_license": "CC by-nc-nd 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "figure_caption": "Morphology, mechanical properties, swelling/water loss kinetics, fatigue resistance, and comparative benchmarking of RN hydrogels. SEM images of hydrogels: a PEG n = 9/90 /OH-GE-Cardol; b freeze-dried PEG n = 9/90 /OH-GE-Cardol; c PEG n = 9 /OH-GE-Cardol. Comparative performance of PEG n = 9/90 /OH-GE-Cardol and PEG n = 9 /OH-GE-Cardol hydrogels: d compressive stress-strain curves; e swelling kinetics in water; f water loss kinetics. Cyclic loading tests for: g PEG n = 9/90 /OH-GE-Cardol and h PEG n = 9/90 /BDPD. i Comparison of tensile strength, toughness, and Young’s modulus between the hydrogel prepared in this work (PEG n = 9/90 /OH-GE-Cardol) and representative single-network hydrogels reported in the literature."
+    },
+    {
+      "file": "exemplars/exemplar_04_hydrogel_tensile_modulus_reconfiguration_NC2026.png",
+      "figure_label": "Fig. 3",
+      "pmcid": "PMC13752301",
+      "doi": "10.1038/s41467-026-78658-8",
+      "paper_title": "Controlled crosslink cleavage and phase separation enable highly stretchable and strong 3D-printed hydrogel for soft robotics",
+      "journal": "Nature Communications",
+      "open_access_license": "CC by-nc-nd 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "figure_caption": "Mechanical performance, printing fidelity, and interfacial properties of PVANB hydrogels before and after network reconfiguration. A Representative tensile stress–strain curve of PVANB gels before and after hydrophobic modification (h-PVANB gel). B Representative tensile stress–strain curves of the reconfigured PVANB gels (r-PVANB gels) prepared with different alkali-treatment times. C Log–log plot of zero-shear viscosity versus molecular weight for PVA solutions at the printing concentration. The slope change indicates the onset of the entangled regime. The red star denotes the PVA grade used in this work. D Photographs of the 6 h-treated r-PVANB gel under 2 kg weight loading. E Tensile strength, strain at break, work of fracture, and tearing energy of PVANB and 6 h-treated r-PVANB gels. Data are mean ± s.d. ( n = 3 independent replicates). F Representative cyclic tensile stress–strain curves of the 6 h-treated r-PVANB gel over 100 loading–unloading cycles. G Comparison of tensile strength and work of fracture between the 6 h-treated r-PVANB gel and reported DLP-printed hydrogels, including 1, PF127-DA-Fe 44 ; 2, All-PEG 45 ; 3, PAAc-5- C Zr4+ 46 ; 4, PAA/AAm/CaCl 2 47 ; 5, AP-PVA 48 ; 6, PZC 49 ; 7, PAM/CS 50 ; 8, Printed DN 51 ; 9, PAAm/CNF/Gly 52 ; 10, PEGDA 53 ; 11, GelMA 53 ; 12, MeHA-NorHA 53 ; 13, PEGDA-AAm 54 ; 14, Sil-MA 55 ; 15, PF-127DA/LiCl 56 ; 16, PAAc+Zr 4+ 57 ; 17, AAm/PEGDA/Fe 3+ Alg 58 ; 18, AAm-PEGDA 59 ; 19, GelMA-SFMA 60 ; 20, CLEAR 15 ; 21, PEGDMA-SH 61 ; 22, ASA 62 ; 23, (PAM-co-PAA)D/CNF 63 ; 24, AM/SMA 64 ; 25, PVA/AAc 65 . Detailed information and references are provided in Supplementary Table S1 . H Spoke-wheel model and analytical equation for resolution analysis, with corresponding optical images of PVANB gel (left) and r-PVANB gel (right). I Quantification of printing fidelity for PVANB and r-PVANB gels based on the analysis in ( H ). Data are mean ± s.d. ( n = 3 independent replicates). J Designed model (left) and corresponding printed structures of PVANB gel (middle) and r-PVANB gel (right). K Deformation and recovery of a spring-like structure printed from r-PVANB gel under cyclic loading. L Fluorescence images of polydimethylsiloxane (PDMS), polyurethane (PU), and the r-PVANB gel after protein-adhesion staining (fluorescein isothiocyanate-labeled bovine serum albumin, FITC-BSA). M Time-dependent friction coefficients of PDMS, PU, and r-PVANB gel."
+    },
+    {
+      "file": "exemplars/exemplar_05_XPS_Zr3d_deconvolution_NC2026.png",
+      "figure_label": "Fig. 4",
+      "pmcid": "PMC13754871",
+      "doi": "10.1038/s41467-026-78352-9",
+      "paper_title": "Photoreversible defect complexation dynamically modulates guest adsorption in metal-organic frameworks",
+      "journal": "Nature Communications",
+      "open_access_license": "CC by 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "figure_caption": "X-ray photoelectron spectroscopy (XPS) evidence for photo-reversible merocyanine (MC)-Zr complexation in P-OMe-UiO. The ex-situ Zr 3 d XPS spectra of a , b P-UiO and c , d P-OMe-UiO before and after ultraviolet (UV) light exposure. The binding energy of Zr 3 d 5/2 in P-OMe-UiO was decreased by ~0.07 eV, while P-UiO remained unchanged. This indicated MC-Zr complexation in P-OMe-UiO after the spiropyran (SP) → MC transition. e Changes in binding energies of O 1 s (blue) and Zr 3 d 5/2 (red) across three phase transitions: Load → UV, UV → Dark, Dark → visible light (Vis). The values are obtained by calculating the difference between the average O 1 s and Zr 3 d 5/2 binding energies of different phase transitions. f In situ Zr 3 d XPS spectra of parent defective UiO-67, P-UiO, and P-OMe-UiO with UV switched on/off and visible light irradiation. g Density functional theory (DFT)-optimized structures showing SP (left) and MC (right) monomers complexed to the Zr-oxo cluster, with MC exhibiting bidentate phenolate-zwitterion binding to open Zr site. h Opposite shifts between ΔZr 3 d ₅/₂ and ΔO 1 s binding energies were only observed in P-OMe-UiO across all photo-induced phase transitions. Atoms in the molecular structures are color-coded as follows: C, gray; H, white; N, blue; Zr, cyan; and O, red."
+    },
+    {
+      "file": "exemplars/exemplar_06_XPS_C1s_multistate_NC2026.png",
+      "figure_label": "Fig. 5",
+      "pmcid": "PMC13754871",
+      "doi": "10.1038/s41467-026-78352-9",
+      "paper_title": "Photoreversible defect complexation dynamically modulates guest adsorption in metal-organic frameworks",
+      "journal": "Nature Communications",
+      "open_access_license": "CC by 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "figure_caption": "Evidence for defect complexation mechanisms. a near-ambient-pressure X-ray photoelectron spectroscopy (NAP-XPS) C 1 s spectra tracking C 1 s binding energies of CO 2 under operando conditions: (i) P-OMe-UiO loaded in ultra-high vacuum (UHV). (ii) Exposing P-OMe-UiO to 1.6 mbar CO 2 /0.4 mbar N 2 atmosphere. This mimicked CO 2 adsorption in darkness. (iii) ultraviolet (UV) irradiation of CO 2 -loaded P-OMe-UiO in an atmosphere comprising 1.6 mbar CO 2 /0.4 mbar N 2 gases. This mimicked using UV irradiation to lower CO 2 adsorption and create a CO 2 working capacity. (iv) visible-light (Vis) irradiation of CO 2 -loaded P-OMe-UiO under 1.6 mbar CO 2 /0.4 mbar N 2 . This mimicked regeneration of P-OMe-UiO. (v) After evacuation to UHV. UV irradiation released CO 2 adsorption, as evidenced by increased peak intensity and complexity. b Na + adsorption capacities (mmol g −1 ) of P-UiO and P-OMe-UiO in aqueous NaCl solutions with concentrations of 500 and 1000 ppm. c Schematic illustration of the photoresponsive behavior of P-UiO and P-OMe-UiO under UV and visible light."
+    },
+    {
+      "file": "exemplars/exemplar_07_FTIR_spectra_isotherm_NC2026.png",
+      "figure_label": "Fig. 2",
+      "pmcid": "PMC13754871",
+      "doi": "10.1038/s41467-026-78352-9",
+      "paper_title": "Photoreversible defect complexation dynamically modulates guest adsorption in metal-organic frameworks",
+      "journal": "Nature Communications",
+      "open_access_license": "CC by 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "figure_caption": "Characterization of spiropyran (SP)-functionalized UiO-67. a Fourier-transform infrared spectroscopy (FTIR) spectra confirming SP incorporation via characteristic non-aromatic C=C stretching (1680 cm −1 ) and C–O/C–N stretching (1250 cm −1 ) vibrations (Shaded regions). b powder X-ray diffraction (PXRD) patterns of SP-UiO and defective UiO-67 indicated the successful formation of SP-UiOs Frameworks. c energy-dispersive X-ray spectroscopy (EDX) N mapping of P-OMe-UiO suggested a uniform distribution of 2 across samples. d N 2 adsorption (●) – desorption (○) isotherms of activated SP-UiO metal-organic frameworks (MOFs) at 77 K showing that pyrrole-COOH ligands enhanced Brunauer–Emmett–Teller (BET) surface area by 3% while benzene-COOH ligands reduced BET surface area by ∼54 %. Photo-switching of e P-UiO and g P-OMe-UiO is observed with ultraviolet-visible (UV–Vis) diffuse reflectance spectroscopy (DRS) before (365 nm UV) and after (450 nm visible light) irradiation (top) and validated with f , h time-dependent density functional theory (TD-DFT) calculations that match SP and merocyanine (MC) states."
+    },
+    {
+      "file": "exemplars/exemplar_08_tensile_tunability_bar_stats_NC2026.png",
+      "figure_label": "Fig. 3",
+      "pmcid": "PMC13873915",
+      "doi": "10.1038/s41467-026-79005-7",
+      "paper_title": "Strong hydrogels through precisely oriented crystallization regulation",
+      "journal": "Nature Communications",
+      "open_access_license": "CC by 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "figure_caption": "Tunability of mechanical properties and structure-property correlations. a Tensile stress-strain curves of AεG-S hydrogels with prestretch ratios (ε) ranging from 0 (unstretched) to 16. b Comparison of the tensile strength and modulus of AεG-S hydrogels with other reported hydrogels (Summarized in Supplementary Table 2 ). c Comparison of tensile strength and modulus between AG-S (unstretched) and A16G-S (ε = 16) hydrogels. Data are presented as mean values ± SD ( n = 5). d Variations in modulus and fracture energy of AεG-S hydrogels with different prestretch ratios. Data are presented as mean values ± SD ( n = 3). e Comparison of the fracture energy and modulus of AεG-S hydrogels with other reported hydrogels. The red dashed line indicates the trade-off between fracture toughness (Γ) and stiffness (E) (Γ = 234.234 kN·m⁻³/² × E⁻¹/²) for state-of-the-art tough hydrogels. f Photograph showing a 12 g A16G-S hydrogel supporting a 75 kg adult performing pull-ups. g Crystallinities of AεG-S hydrogels in the dry and swollen states. h Variation of Herman’s orientation factor at different prestretch ratios. i Relative content (C f ) of highly oriented nanofibrils at different prestretch ratios. j 2D-SAXS pattern of A16G-S hydrogel. The dashed lines denote the boundary defining equatorial and meridional regions. k Long period of lamellar crystals in AεG-S hydrogels in the equatorial and meridian regions as a function of prestretch ratio. l Schematic illustration comparing the structures of AG-S and A16G-S hydrogels. m POM images (top), SEM images (middle), and 2D-WAXS patterns (bottom) of AεG-S hydrogels with prestretch ratios (ε) ranging from 0 (unstretched) to 16."
+    }
+  ]
+}
